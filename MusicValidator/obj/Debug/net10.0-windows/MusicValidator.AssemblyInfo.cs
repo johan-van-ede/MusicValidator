@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MusicValidator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("0.12.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.12.0-test.1+475ab406d3740ad67a04a93620731fddbc6138f7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.12.0-test.1+4dd732ff051cb3a9c4b59e202e06f14cd8e968f8")]
 [assembly: System.Reflection.AssemblyProductAttribute("MusicValidator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MusicValidator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("0.12.0.0")]
